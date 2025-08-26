@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:ital,wght@0,400;1,700&display=swap');
+*{
+      font-family: "Poppins", sans-serif;
+      padding: 0;
+      margin: 0;
+      a{
+        color: white;
+        text-decoration: none;
+      }
+}
+body{
+    background-image: linear-gradient(to right,#01022d,#000);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#container{
+    width: 90%;
+    height: 640px;
+    background-image: linear-gradient(to right,#01022d96,#000000a2),
+    url(download.webp);
+    background-position: center;
+
+}
+#container:hover{
+    width: 90%;
+    height: 640px;
+    background-image: linear-gradient(to right,#01022d96,transparent),
+    url(download.webp);
+
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+#logo{
+font-size: 30px;
+text-transform: uppercase;
+}
+ul{
+    width: 60%;
+    list-style: none;
+    display: flex;
+    justify-content: space-evenly;
+}
+ul a{
+    border-bottom: 2px solid transparent;
+}
+ul a:hover{
+    border-bottom: 2px solid white;
+}
